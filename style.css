@@ -1,0 +1,41 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #2a5d5a;
+}
+
+.H1 {
+  background-color: #311313;
+  color: white;
+  width: 636px;
+  height: 116px;
+  font-size: 64px;
+  font-style: bold;
+  font-weight: 700;
+  text-align: center;
+
+  margin: 22px auto 61px auto;
+  padding: 24px 30px 15px 28px;
+}
+.title {
+  border: #ff0606 solid 10px;
+  padding: 39px 52px 51px 52px;
+  margin: 0 auto;
+  background-color: black;
+  width: 1000px;
+  margin-bottom: 187px;
+}
+.info {
+  font-size: 24px;
+  font-weight: 700px;
+  color: black;
+  background-color: #1fe8b7;
+  padding: 54px 40px;
+}
+.top {
+  margin-top: 30px;
+}
